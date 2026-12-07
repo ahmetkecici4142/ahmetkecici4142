@@ -21,7 +21,7 @@ RESTful API geliştirme, veritabanı tasarımı, yazılım mimarisi ve problem �
 ## ⚡ Tech Stack
 
 **Languages and Tools**
-<p>
+<p style="max-width=400px">
 <img src="https://skillicons.dev/icons?i=bootstrap,tailwind,react,java,spring,nodejs,express,nextjs,nestjs,docker,linux,react,git,aws,postgres,redis" />
 </p>
 
